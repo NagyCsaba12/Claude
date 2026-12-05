@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#090909">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="128x128" href="/favicon-128.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Kétszárnyú kapu automatizálása Motorline Persa motorral | TecForce</title>
+<meta name="description" content="Hogyan készül egy kapuautomatika lépésről lépésre: pontos mérés, egyedi konzolok, vegyi rögzítés, rendezett kábelezés és egy formatervezett Motorline Persa motor ütköző nélkül.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self' https://api.web3forms.com; upgrade-insecure-requests;">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://tecforce.ro/munkaink/kapu-motor-telepites/">
+<link rel="alternate" hreflang="hu" href="https://tecforce.ro/munkaink/kapu-motor-telepites/">
+<link rel="alternate" hreflang="ro" href="https://tecforce.ro/ro/lucrari/instalare-motor-poarta/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Kétszárnyú kapu automatizálása Motorline Persa motorral | TecForce">
+<meta property="og:description" content="Hogyan készül egy kapuautomatika lépésről lépésre: pontos mérés, egyedi konzolok, vegyi rögzítés, rendezett kábelezés és egy formatervezett Motorline Persa motor ütköző nélkül.">
+<meta property="og:url" content="https://tecforce.ro/munkaink/kapu-motor-telepites/">
+<meta property="og:image" content="https://tecforce.ro/images/ref/kapu-kesz-este.jpg">
+<link rel="stylesheet" href="/assets/site.3995819115.css">
+<style>
+.post-hero{padding:150px 0 70px;background:radial-gradient(1000px 420px at 70% -10%,rgba(10,123,255,.18),transparent 60%),#090909}
+.post-hero h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.12;font-weight:700;max-width:900px;margin:14px 0 18px}
+.post-hero p.lead{color:var(--dim);font-size:1.12rem;line-height:1.7;max-width:680px}
+.post-back{display:block;color:var(--dim);font-size:.9rem;margin-bottom:26px;text-decoration:none}
+.post-back:hover{color:#fff}
+.post-hero-img{display:block;width:100%;height:min(78vh,760px);object-fit:cover;object-position:center 62%}
+.pstep{display:grid;grid-template-columns:1fr 1fr;min-height:min(86vh,820px);background:#090909}
+.pstep:nth-of-type(even){background:#0e0f12}
+.pstep .pimg{position:relative;overflow:hidden;min-height:420px}
+.pstep .pimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pstep .ptxt{display:flex;flex-direction:column;justify-content:center;padding:70px clamp(28px,6vw,110px)}
+.pstep.flip .pimg{order:2}
+.pnum{font-size:clamp(3rem,7vw,5.5rem);font-weight:800;line-height:1;background:linear-gradient(90deg,var(--blue),var(--orange));-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+.ptxt h2{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.15;margin-bottom:18px}
+.ptxt p{color:#c9ced6;font-size:1.08rem;line-height:1.8;max-width:560px}
+.ptxt p b{color:#fff}
+.pend{position:relative;background:#090909}
+.pend img{display:block;width:100%;height:min(80vh,780px);object-fit:cover}
+.pend .pend-txt{max-width:900px;margin:0 auto;padding:80px 28px 40px;text-align:center}
+.pend h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:12px 0 18px}
+.pend p{color:#c9ced6;font-size:1.1rem;line-height:1.8}
+.pcta{background:#0e0f12;padding:90px 0;text-align:center}
+.pcta h2{font-size:clamp(1.7rem,3.5vw,2.4rem);margin-bottom:14px}
+.pcta p{color:var(--dim);margin:0 auto 28px;max-width:560px;line-height:1.7}
+.pcta .btn{width:auto;display:inline-flex}
+#siteHeader .burger,.nav-links{ }
+@media(max-width:860px){
+ .pstep{grid-template-columns:1fr;min-height:0}
+ .pstep.flip .pimg{order:0}
+ .pstep .pimg{min-height:0;aspect-ratio:3/4}
+ .pstep .ptxt{padding:44px 24px 56px}
+ .post-hero{padding:120px 0 50px}
+ #siteHeader .burger{display:none}
+ .nav-links{display:none}
+}
+</style>
+</head>
+<body>
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="/" class="brand">
+        <img src="/assets/logo.77eb47f85d.webp" alt="TecForce logó">
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="/#szolgaltatasok">Szolgáltatások</a>
+        <a href="/#miertmi">Miért mi?</a>
+        <a href="/#referenciak">Referenciák</a>
+        <a href="/#gyik">GYIK</a>
+        <a href="/#kalkulator">Árkalkulátor</a>
+        <a href="/#kapcsolat">Kapcsolat</a>
+      </div>
+      <div class="nav-cta">
+        <a href="/#kapcsolat" class="btn btn-orange btn-sm"><span>Ajánlatot kérek</span></a>
+      </div>
+      <div class="lang-switch" id="langSwitchDesktop">
+        <a class="lang-btn active" data-lang="hu" href="/munkaink/kapu-motor-telepites/" hreflang="hu" lang="hu" aria-label="Magyar nyelv">HU</a>
+        <a class="lang-btn" data-lang="ro" href="/ro/lucrari/instalare-motor-poarta/" hreflang="ro" lang="ro" aria-label="Limba română">RO</a>
+      </div>
+      <button hidden class="burger" id="burgerBtn" aria-label="Menü megnyitása" aria-expanded="false" aria-controls="mobileMenu">☰</button>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="post-hero"><div class="wrap"><a class="post-back" href="/#referenciak">← Vissza a referenciákhoz</a><div class="eyebrow">Legutóbbi munkánk</div><h1>Kétszárnyú kapu automatizálása <span class="grad-text">Motorline Persa</span> motorral</h1><p class="lead">Különleges helyzetű kapu, formatervezett motor és egy munka, ami sötétedés után ért véget. Így készült, lépésről lépésre.</p></div></section>
+<section class="pstep"><div class="pimg"><img src="/images/ref/kapu-konzol-kabel.jpg" alt="A felszerelt konzol a pilléren, mellette a kivezetett kábel" width="1512" height="2016" loading="lazy"></div><div class="ptxt"><div class="pnum">01</div><h2>Pontos mérés</h2><p>Minden telepítés ugyanazzal kezdődik: <b>pontosan kimérjük a konzolok helyét.</b> Ennél a projektnél a kapu sajátos helyzete és felszerelése miatt a konzolokat (a motor tartótalpait) módosítani kellett, a szokásos megoldás nem illett rá. Egyedi konzolokat készítettünk, hogy a motor a kapuszárnyhoz pontosan a megfelelő szögben álljon.</p></div></section>
+<section class="pstep flip"><div class="pimg"><img src="/images/ref/kapu-furas.jpg" alt="Fúrókalapács a kimért jelnél, a kőpillérben" width="1512" height="2016" loading="lazy"></div><div class="ptxt"><div class="pnum">02</div><h2>Fúrás</h2><p>A mérés után <b>kifúrjuk a lyukakat a rögzítéshez.</b> A jelölés a pillér kövén marad, a furat pedig pontosan arra kerül. Itt nincs helye a „nagyjából jó"-nak: a konzol helyzetén múlik, hogy a kapu simán és egyenesen jár-e.</p></div></section>
+<section class="pstep"><div class="pimg"><img src="/images/ref/kapu-vegyi-szarak.jpg" alt="Három M10-es menetes szár, alátéttel és anyával a pillérben" width="1512" height="2016" loading="lazy"></div><div class="ptxt"><div class="pnum">03</div><h2>Vegyi rögzítés</h2><p>A motorokat <b>M10×160-as menetes szárakkal, vegyi rögzítéssel</b> erősítjük a pillérhez. Ezt a megoldást mindig vegyi kötőanyaggal használjuk: a kapu mozgása folyamatosan terheli a rögzítést, a vegyi horgony pedig a teljes mélységben kitölti a furatot, ezért sokkal erősebb, mint egy sima dűbel.</p></div></section>
+<section class="pstep flip"><div class="pimg"><img src="/images/ref/kapu-motor-kotodoboz.jpg" alt="Védőcsőben futó kábel a pillér mentén, kötődoboz a motor alatt" width="1512" height="2016" loading="lazy"></div><div class="ptxt"><div class="pnum">04</div><h2>Rendezett kábelezés</h2><p>Ezután <b>elrendezzük a kábeleket,</b> hogy semmi ne lógjon. A kábel védőcsőben fut a pillér mentén a kötődobozig, így nem akad be, nem sérül, és évek múlva is rendezett marad. Csak ezután szereljük fel a motorokat.</p></div></section>
+<section class="pstep"><div class="pimg"><img src="/images/ref/kapu-konzol-motor.jpg" alt="A felszerelt Motorline motor a konzolon, oldalról" width="1512" height="2016" loading="lazy"></div><div class="ptxt"><div class="pnum">05</div><h2>A motor</h2><p>Erre a kapura egy igazán szép, <b>formatervezett Motorline Persa alsó kihajtású motor</b> került. Azért ezt választottuk, mert <b>a talaj emelkedése miatt nem tudtunk a kapu elé ütközőt szerelni.</b> Ez a motor ezt a problémát megoldja: nem kell hozzá talajütköző, a kapu mégis pontosan és biztonságosan áll meg a végpontokban.</p></div></section>
+<section class="pend"><img src="/images/ref/kapu-kesz-este.jpg" alt="A kész kétszárnyú kapu esti megvilágításban, a motorokkal" width="2016" height="1512" loading="lazy"><div class="pend-txt"><div class="eyebrow">Az eredmény</div><h2>Sötétedés után lettünk készen</h2><p>A munka csak sötétedés után fejeződött be, de a próbát nem hagytuk másnapra: a kapu még aznap este rendben nyílt és zárt. A lámpafényben a formatervezett motorok és a rendezett kábelezés is jól mutatnak.</p></div></section>
+<section class="pcta"><div class="wrap"><h2>Önnek is kapura van szüksége?</h2><p>Ingyenes helyszíni felmérés, 24 órán belüli válasz. Az árajánlat kötelezettség nélküli.</p><a href="/#kapcsolat" class="btn btn-orange"><span>Ajánlatot kérek</span></a></div></section>
+</main>
+<footer>
+  <div class="foot-glow"></div>
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <img src="/assets/logo.77eb47f85d.webp" alt="TecForce" style="height:34px;">
+      <p>Kapuautomatika profi kivitelezésben — tervezéstől a szervizig, egy kézből.</p>
+      <div class="foot-social">
+        <a href="https://www.facebook.com/share/1D1Vw3S69g/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="TecForce Facebook oldala" class="foot-social-btn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M22 12.06C22 6.51 17.52 2 12 2S2 6.51 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.51 1.49-3.9 3.77-3.9 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.87h2.77l-.44 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94z"/></svg>
+          <span>Facebook</span>
+        </a>
+      </div>
+    </div>
+    <div class="foot-col foot-services">
+      <h4>Szolgáltatások</h4>
+      <ul><li><a href="/#szolgaltatasok">Tolókapu automatika</a></li><li><a href="/#szolgaltatasok">Szárnyaskapu</a></li><li><a href="/#szolgaltatasok">Sorompó</a></li><li><a href="/#szolgaltatasok">Garázskapu</a></li><li><a href="/#szolgaltatasok">Okos vezérlés</a></li><li><a href="/#szolgaltatasok">Szerviz &amp; Karbantartás</a></li></ul>
+    </div>
+    <div class="foot-col">
+      <h4>Cég</h4>
+      <ul>
+        <li><a href="/#miertmi">Miért mi?</a></li>
+        <li><a href="/#referenciak">Referenciák</a></li>
+        <li><a href="/#gyik">GYIK</a></li>
+        <li><a href="/#kalkulator">Árkalkulátor</a></li>
+        <li><a href="/#kapcsolat">Kapcsolat</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h4>Jogi</h4>
+      <ul>
+        <li><a href="/#privacy">Adatkezelési tájékoztató</a></li>
+        <li><a href="/#terms">ÁSZF</a></li>
+        <li><a href="/#legal">Cégadatok</a></li>
+        <li data-cookie-settings hidden><a href="/#cookie-settings">Süti-beállítások</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Romanian legal compliance: company identification + ANPC SAL/SOL badges -->
+  <div class="wrap legal-accordions">
+    <details class="legal-details" id="legal">
+      <summary>Cégadatok</summary>
+      <div>
+        <p>Nagy S. Csaba Egyéni Vállalkozás (Întreprindere Individuală) · CUI: 46883058 · Cégjegyzékszám: F14/321/2022 · EUID: ROONRC.F14/321/2022 · Fő tevékenység: 4321 – Villanyszerelés · Székhely: Zabala (Zábola) 736. szám, Kovászna megye, Románia · E-mail: info@tecforce.ro</p>
+        <p class="legal-note">A fenti azonosító adatok a Román Cégbíróság (ONRC) nyilvántartása alapján valósak és naprakészek.</p>
+        <div class="legal-badges">
+          <a href="https://www.anpc.ro/sal" target="_blank" rel="noopener noreferrer" class="legal-badge">Alternatív Vitarendezés (SAL)</a>
+          <a href="https://consumer-redress.ec.europa.eu/list-alternative-dispute-resolution-adr-bodies_en" target="_blank" rel="noopener noreferrer" class="legal-badge">EU vitarendezési szervezetek jegyzéke</a>
+        </div>
+      </div>
+    </details>
+    <details class="legal-details" id="privacy">
+      <summary>Adatkezelési tájékoztató</summary>
+      <div><p><b>Adatkezelő:</b> Nagy S. Csaba Egyéni Vállalkozás (Întreprindere Individuală), CUI: 46883058, Cégjegyzékszám: F14/321/2022, székhely: Zabala (Zábola) 736. szám, Kovászna megye, Románia. Kapcsolat: info@tecforce.ro. Adatvédelmi tisztviselőt (DPO) nem neveztünk ki, mert erre jogszabály nem kötelez; adatvédelmi kérdéseivel a fenti elérhetőségeken fordulhat hozzánk. Utolsó frissítés: 2026. október 27.</p><h5>Milyen adatokat kezelünk, milyen célból, jogalappal és ideig?</h5><ul><li><b>Kapcsolatfelvétel és ajánlatkérés (űrlap, e-mail, telefon):</b> név, telefonszám, e-mail cím (az űrlapon nem kötelező) és az üzenet szövege — az Ön megkeresésének megválaszolása, helyszíni felmérés és árajánlat készítése céljából. Jogalap: GDPR 6. cikk (1) b) pont (szerződéskötést megelőző lépések az Ön kérésére), általános érdeklődés esetén 6. cikk (1) f) pont (jogos érdek a megkeresés megválaszolására). Megőrzés: a megkeresés lezárásáig, legfeljebb 2 évig; szerződéskötés esetén a szerződéses és számviteli megőrzési szabályok (82/1991. sz. számviteli törvény) szerinti ideig.</li><li><b>Árkalkulátor és virtuális asszisztens:</b> mindkettő kizárólag az Ön böngészőjében fut. A megadott válaszokat és a chat-üzeneteket nem küldjük el és nem tároljuk. Ha a kalkulátor eredményénél a „Pontos ajánlatot kérek” gombra kattint, az eredmény csak az űrlap üzenet-mezőjébe kerül; hozzánk csak akkor jut el, ha Ön az űrlapot elküldi.</li><li><b>Spam- és visszaélés-elleni védelem:</b> az űrlap technikai jelzései (rejtett csapdamező, kitöltési idő) a böngészőben értékelődnek ki, és nem kerülnek tárolásra. Jogalap: GDPR 6. cikk (1) f) pont (jogos érdek: a weboldal biztonságos működtetése).</li><li><b>Szerver naplófájlok és látogatottsági statisztika:</b> a weboldal kiszolgálásakor automatikusan naplózzuk a látogatás technikai adatait: az IP-címből és a böngészőadatból képzett, naponta változó, visszafejthetetlen azonosítót (maga az IP-cím nem kerül tárolásra), az IP-címből becsült országot, régiót, várost és internetszolgáltatót, a böngésző és az eszköz típusát (User-Agent), a nyelvi beállítást, a hivatkozó oldalt, a megtekintett oldalt, az időpontot és a válaszkódot. A hirdetési kattintás-azonosítókat (pl. gclid, fbclid) a naplóból kiszűrjük. Ezekből összesített látogatottsági statisztikát készítünk; az adatok alapján Önt személyesen nem azonosítjuk. Jogalap: GDPR 6. cikk (1) f) pont (jogos érdek: a weboldal működtetése, biztonsága és fejlesztése). A naplófájlokat legfeljebb 90 napig őrizzük meg. A hálózati szolgáltató (Cloudflare) a kiszolgálás technikai szükségleteihez ideiglenesen az IP-címet is kezeli; azt mi nem tároljuk. Az érdekmérlegelési teszt kérésre rendelkezésre áll.</li><li><b>Külső hivatkozások:</b> a weboldalról a Facebook-oldalunkra mutató hivatkozás külső szolgáltatóhoz visz; a kattintás után az ő adatkezelési szabályai érvényesek. A Facebook-tartalmakat nem ágyazzuk be az oldalba.</li></ul><h5>Kötelező-e az adatszolgáltatás?</h5><p>Az űrlap kitöltése minden esetben önkéntes. Az adatok megadása nélkül azonban nem tudjuk megválaszolni a megkeresését.</p><h5>Automatizált döntéshozatal</h5><p>A weboldal nem alkalmaz automatizált döntéshozatalt vagy profilalkotást. A virtuális asszisztens előre megírt válaszokat ad, nem hoz Önre vonatkozó döntést.</p><h5>Kinek továbbítjuk az adatokat?</h5><p>Adatfeldolgozóink: az űrlap elküldését technikailag közvetítő Web3Forms szolgáltatás; a tárhely- és hálózati szolgáltatónk (Cloudflare, Inc.), amelynek rendszerében a naplófájlok tárolódnak; valamint az e-mail szolgáltatónk (Google – Gmail), ahol az Ön üzenetei is tárolódnak. Analitikai vagy hirdetési célú harmadik fél (pl. Google Analytics, Meta Pixel) jelenleg nem kap adatot a látogatásáról. Jogszabályi kötelezettség esetén (pl. hatósági megkeresés) az adatokat az arra jogosult hatóságnak átadhatjuk. Az Ön adatait nem adjuk el, és marketing célból más cégeknek nem adjuk át.</p><h5>Adattovábbítás az Európai Gazdasági Térségen kívülre</h5><p>A fenti szolgáltatók (különösen a Cloudflare, a Google és a Web3Forms) az adatokat az EGT-n kívül, pl. az Egyesült Államokban is feldolgozhatják. Ez megfelelő garanciák mellett történik (az Európai Bizottság megfelelőségi határozata alapján az EU–USA adatvédelmi keretrendszer szerint tanúsított szolgáltatóknál, egyébként általános szerződési feltételek alapján). A garanciák másolatát kérésére rendelkezésére bocsátjuk.</p><h5>Meddig tároljuk az adatokat?</h5><p>Az egyes adatkörök megőrzési idejét fent, az adatkörök mellett tüntettük fel. Az űrlapon vagy e-mailben kapott adatokat a megkeresés lezárásáig, de legfeljebb 2 évig őrizzük meg, kivéve, ha jogszabály (pl. számviteli szabályok) hosszabb megőrzést ír elő, vagy szerződés jön létre.</p><h5>Sütik és helyi tárolás</h5><ul><li>A nyelvi beállítás a böngésző helyi tárolójában (localStorage) kerül mentésre, kizárólag a felhasználói élmény javítása céljából — ehhez nincs szükség hozzájárulásra, mivel a weboldal alapműködéséhez szükséges.</li><li>A betűtípusokat saját szerverünkről töltjük be, nem a Google szervereiről — ez nem jár adattovábbítással.</li><li>Analitikai vagy követő sütiket nem használunk; a látogatottsági statisztika a szerver naplófájljaiból készül.</li><li>Harmadik féltől származó marketing- vagy hirdetési sütiket nem használunk.</li></ul><h5>Az Ön jogai</h5><p>A GDPR alapján joga van: hozzáférni az adataihoz (15. cikk), azokat helyesbíteni (16.) vagy töröltetni (17.), az adatkezelést korlátozni (18.), adathordozhatóságot kérni (20.), valamint a hozzájáruláson alapuló adatkezelés esetén a hozzájárulást bármikor, indoklás nélkül visszavonni (7. cikk (3) bekezdés). Ezen jogok gyakorlásához írjon az info@tecforce.ro címre — kérelmére legkésőbb egy hónapon belül válaszolunk.</p><p><b>Tiltakozás joga (GDPR 21. cikk):</b> Ön bármikor, saját helyzetével kapcsolatos okból tiltakozhat a jogos érdeken alapuló adatkezelés (pl. szerver naplófájlok, megkeresések megválaszolása) ellen. Tiltakozását az info@tecforce.ro címen jelezheti; ilyenkor az adatkezelést megszüntetjük, kivéve, ha azt olyan kényszerítő erejű jogos okok indokolják, amelyek elsőbbséget élveznek az Ön érdekeivel szemben, vagy ha jogi igények előterjesztéséhez, érvényesítéséhez vagy védelméhez szükséges.</p><h5>Panasz benyújtása</h5><p>Amennyiben úgy véli, hogy adatkezelésünk sérti a jogait, panasszal fordulhat a Román Nemzeti Adatvédelmi Felügyeleti Hatósághoz (Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal, ANSPDCP; B-dul G-ral. Gheorghe Magheru 28–30, sector 1, 010336 București; anspdcp@dataprotection.ro; www.dataprotection.ro), vagy az Európai Unió bármely más tagállamában lévő felügyeleti hatósághoz, illetve a lakóhelye szerint illetékes bírósághoz.</p><h5>Gyermekek</h5><p>A weboldal nem 16 év alatti személyeknek szól, ezért tudatosan nem gyűjtünk tőlük személyes adatot. Ha úgy véli, hogy gyermek adatát kaptuk meg, kérjük, jelezze, és töröljük.</p><h5>A tájékoztató módosítása</h5><p>Ezt a tájékoztatót módosíthatjuk (pl. új szolgáltatás vagy jogszabályváltozás miatt); a mindenkori hatályos változat ezen az oldalon érhető el. Utolsó frissítés: 2026. október 27.</p></div>
+    </details>
+    <details class="legal-details" id="terms">
+      <summary>Általános Szerződési Feltételek</summary>
+      <div><p><b>Szolgáltató:</b> Nagy S. Csaba Egyéni Vállalkozás (Întreprindere Individuală), CUI: 46883058, Cégjegyzékszám: F14/321/2022, székhely: Zabala (Zábola) 736. szám, Kovászna megye, Románia, e-mail: info@tecforce.ro. Hatályos: 2026. október 27.</p><h5>1. A szolgáltatások köre</h5><p>A Szolgáltató kapuautomatizálási (tolókapu, szárnyaskapu, sorompó, garázskapu) és a kapukhoz kapcsolódó vezérlési megoldások (pl. távirányító, telefonos nyitás) kivitelezési, valamint szerviz- és karbantartási szolgáltatásokat nyújt, elsősorban Kovászna, Hargita, Brassó és Maros megye területén.</p><h5>2. Árak, árkalkulátor, árajánlat</h5><p>A weboldalon található árkalkulátor tájékoztató jellegű, nem kötelező érvényű becslést ad. A végleges ár a helyszíni felmérés után, az egyedi írásos árajánlatban kerül meghatározásra; a végleges árat a telepítés körülményei (távolság, elektromos hálózat, a kapu állapota stb.) befolyásolják. Az árajánlat tartalmazza a szolgáltatás tárgyát és terjedelmét, az árat, a teljesítési határidőt, a jótállás feltételeit és az ajánlat érvényességi idejét. A feltüntetett árak az ÁFA-t tartalmazzák.</p><h5>3. A szerződés létrejötte</h5><p>A weboldalon, e-mailben vagy telefonon leadott érdeklődés még nem hoz létre szerződést. A szerződés a helyszíni felmérést követően, az egyedi írásos árajánlat mindkét fél általi elfogadásával jön létre. A szerződés egy példányát Önnek papíron vagy tartós adathordozón (pl. e-mailben) átadjuk.</p><h5>4. Elállási jog fogyasztók számára</h5><p>Ha Ön fogyasztó, és a szerződést távollévők között (pl. e-mailben, telefonon) vagy az üzleti helyiségen kívül (pl. otthonában, a helyszíni felmérés során) köti, a 34/2014. sz. sürgősségi kormányrendelet (OUG 34/2014) alapján főszabály szerint 14 napon belül indoklás nélkül elállhat a szerződéstől; szolgáltatási szerződés esetén a határidő a szerződéskötés napjától számít. Elállását egyértelmű nyilatkozattal közölheti velünk (e-mail: info@tecforce.ro, vagy postán a székhelyünk címére); használhatja az alábbi mintát is, de ez nem kötelező. Ha kérésére a szolgáltatás teljesítése még a 14 napos határidő alatt megkezdődik, az elállásig teljesített szolgáltatással arányos díjat kell fizetnie.</p><p>Az OUG 34/2014 16. cikke szerint nincs elállási jog többek között, ha (a) a szolgáltatás teljes egészében teljesült, és a teljesítés az Ön kifejezett előzetes kérésére, annak tudomásulvételével kezdődött, hogy a teljes teljesítés után elveszíti az elállási jogát; (c) a terméket az Ön egyedi kérése szerint állították elő vagy egyértelműen személyre szabták; (h) Ön kifejezetten sürgős javítás vagy karbantartás céljából kérte a kiszállást. Az elállási jog fennállásáról és feltételeiről a szerződéskötés előtt, az egyedi ajánlatban írásban tájékoztatjuk.</p><p><b>Elállási nyilatkozat (minta):</b> Címzett: Nagy S. Csaba Egyéni Vállalkozás, Zabala (Zábola) 736. szám, Kovászna megye, Románia, info@tecforce.ro. Alulírott kijelentem, hogy elállok a következő szolgáltatás nyújtására irányuló szerződésemtől: [a szolgáltatás megnevezése]. A szerződéskötés napja: [dátum]. A fogyasztó neve: [név]. A fogyasztó címe: [cím]. A fogyasztó aláírása (csak papíron közölt nyilatkozat esetén): [aláírás]. Kelt: [dátum].</p><h5>5. Teljesítés, jótállás és szavatosság</h5><p>A teljesítés módját és határidejét az egyedi szerződés tartalmazza. A Szolgáltató a telepített rendszerekre és az elvégzett munkára az egyedi szerződésben rögzített jótállást vállalja, a beépített termékek gyártói garanciájának sérelme nélkül. A szerződéses jótállás nem érinti a fogyasztót a hatályos jogszabályok (pl. a fogyasztói adásvételről szóló 140/2021. sz. sürgősségi kormányrendelet, illetve a Polgári Törvénykönyv) alapján megillető jogokat.</p><h5>6. Panaszkezelés és vitarendezés</h5><p>Panaszát az info@tecforce.ro e-mail-címen fogadjuk, és törekszünk annak 30 napon belüli megválaszolására. Ha a panasz nem rendeződik, Ön fogyasztóként jogosult az Országos Fogyasztóvédelmi Hatósághoz (ANPC, www.anpc.ro) fordulni, illetve az alternatív vitarendezési (SAL) eljárást igénybe venni (tájékoztatás: www.anpc.ro/sal; kérelem: reclamatiisal.anpc.ro), vagy bírósághoz fordulni. Az EU alternatív vitarendezési szervezeteinek jegyzéke a consumer-redress.ec.europa.eu oldalon érhető el. Az Európai Bizottság korábbi online vitarendezési (ODR) platformja 2025. július 20-án megszűnt.</p><h5>7. A weboldal használata és szerzői jog</h5><p>A weboldal szövegei, képei, logója és egyéb tartalma a szerzői jogi (8/1996. sz. törvény) és egyéb jogszabályok védelme alatt áll; azok a Szolgáltató előzetes írásbeli engedélye nélkül nem másolhatók, nem tehetők közzé és nem használhatók fel kereskedelmi célra. A weboldal tájékoztató jellegű; a tartalom pontosságára törekszünk, de az átmeneti elérhetetlenségért vagy a tájékoztató adatok eltéréséért való, jogszabály által nem kizárható felelősségünket ez nem érinti. A weboldal külső oldalakra mutató hivatkozásokat tartalmazhat, amelyek tartalmáért nem felelünk.</p><h5>8. Adatkezelés</h5><p>A személyes adatok kezeléséről az Adatkezelési tájékoztató ad részletes információt.</p><h5>9. Irányadó jog és joghatóság</h5><p>A jelen feltételekre Románia hatályos joga irányadó, a fogyasztót a lakóhelye szerinti kötelező jogszabályi rendelkezések alapján megillető jogok sérelme nélkül. Fogyasztói jogvita esetén a fogyasztó a lakóhelye szerint illetékes bírósághoz is fordulhat.</p><h5>10. Módosítás</h5><p>A Szolgáltató a jelen feltételeket egyoldalúan módosíthatja; a módosítás a weboldalon való közzétételtől hatályos, a már megkötött szerződésekre az a változat irányadó, amely a szerződéskötéskor hatályos volt.</p></div>
+    </details>
+  </div>
+
+  <div class="wrap foot-bottom">
+    <span>© 2026 TecForce. Minden jog fenntartva.</span>
+  </div>
+</footer>
+</body>
+</html>
